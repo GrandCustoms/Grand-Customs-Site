@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Mobile viewport with safe-area support for iPhone notch -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6c8d8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Grand Customs">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <title>Grand Customs LLC — Custom Clothing & Embroidered Patches</title>
+  <meta name="description" content="Grand Customs LLC creates handmade custom clothing and embroidered patches for all. From unique apparel to Velcro and iron-on patches, each piece is crafted with care in Buffalo, NY.">
+  <meta property="og:title" content="Grand Customs LLC — Custom Clothing & Embroidered Patches">
+  <meta property="og:description" content="Grand Customs LLC creates handmade custom clothing and embroidered patches for all. From unique apparel to Velcro and iron-on patches, each piece is crafted with care in Buffalo, NY.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="#top" aria-label="Grand Customs Home">
+      <img src="assets/logo.svg" alt="Grand Customs logo" width="120" height="32" decoding="async">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#size">Size Guide</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" role="banner">
+      <div class="hero-content">
+        <h1>Custom Clothing & Patches</h1>
+        <p>Handmade pieces and embroidered patches—Velcro or iron-on—crafted with care in Buffalo, NY.</p>
+        <div class="cta-row">
+          <a href="#shop" class="btn">Shop New</a>
+          <a href="#contact" class="btn btn-secondary">Start a Custom Order</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.jpg"
+             alt="Custom patch and apparel from Grand Customs"
+             width="1400" height="900"
+             loading="lazy" decoding="async"
+             sizes="(max-width: 900px) 100vw, 50vw">
+      </figure>
+    </section>
+
+    <section id="shop" class="grid-section">
+      <header class="section-head">
+        <h2>New Arrivals</h2>
+        <p>Small-batch drops. Made with care.</p>
+      </header>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/placeholder-1.jpg" alt="Soft pink caftan dress" width="1000" height="800" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Blush Caftan</h3>
+            <p>Floaty silhouette, adjustable tie.</p>
+            <button class="btn small" data-action="notify">Notify me</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/placeholder-2.jpg" alt="Custom embroidered patch on denim" width="1000" height="800" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Custom Patch (4×4)</h3>
+            <p>Velcro or iron-on backing.</p>
+            <button class="btn small" data-action="notify">Notify me</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/placeholder-3.jpg" alt="Two-piece lounge set" width="1000" height="800" loading="lazy" decoding="async">
+          <div class="card-body">
+            <h3>Lounge Set</h3>
+            <p>Soft knit, easy fit.</p>
+            <button class="btn small" data-action="notify">Notify me</button>
+          </div>
+        </article>
+      </div>
+      <p class="hint">Ready to sell? Connect these buttons to your Shopify or Square store.</p>
+      <a class="btn wide" href="#" aria-disabled="true">View Full Shop</a>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-inner">
+        <header class="section-head">
+          <h2>About Grand Customs</h2>
+          <p>Buffalo-born brand crafting custom clothing and embroidered patches for all.</p>
+        </header>
+        <p>Every piece is designed and sewn in small batches. We prioritize premium fabrics, thoughtful fit, and a made-for-you experience. Need a specific length, sleeve, colorway, or a bulk patch order? We’ve got you.</p>
+        <ul class="checks">
+          <li>Made to order & small-batch</li>
+          <li>Custom sizing available</li>
+          <li>Velcro or iron-on patch backing</li>
+          <li>Fast, friendly communication</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="size" class="size-guide">
+      <header class="section-head">
+        <h2>Size Guide</h2>
+        <p>Find your perfect fit.</p>
+      </header>
+      <div class="size-table-wrap">
+        <table class="size-table" aria-describedby="size-notes">
+          <thead>
+            <tr><th>Size</th><th>Bust (in)</th><th>Waist (in)</th><th>Hip (in)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>XS</td><td>31–33</td><td>24–26</td><td>34–36</td></tr>
+            <tr><td>S</td><td>33–35</td><td>26–28</td><td>36–38</td></tr>
+            <tr><td>M</td><td>35–38</td><td>28–31</td><td>38–41</td></tr>
+            <tr><td>L</td><td>38–41</td><td>31–34</td><td>41–44</td></tr>
+            <tr><td>XL</td><td>41–44</td><td>34–37</td><td>44–47</td></tr>
+            <tr><td>2X</td><td>44–48</td><td>37–41</td><td>47–51</td></tr>
+          </tbody>
+        </table>
+        <p id="size-notes" class="notes">Tip: For custom sizing, include your measurements at checkout.</p>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <header class="section-head">
+        <h2>What customers say</h2>
+      </header>
+      <div class="quotes">
+        <blockquote>
+          “The caftan is stunning and comfy. I asked for extra length—perfect!”
+          <footer>— A. Jackson</footer>
+        </blockquote>
+        <blockquote>
+          “Patch quality is amazing. Fast turnaround and great communication.”
+          <footer>— M. Rivera</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <header class="section-head">
+        <h2>FAQ</h2>
+      </header>
+      <details>
+        <summary>How long does a custom order take?</summary>
+        <p>Most items ship in 7–14 business days depending on fabric and complexity.</p>
+      </details>
+      <details>
+        <summary>What’s your return policy?</summary>
+        <p>Unworn items within 14 days. Custom pieces may qualify for alterations or store credit.</p>
+      </details>
+      <details>
+        <summary>Do you offer local pickup?</summary>
+        <p>Yes—Buffalo, NY area. You’ll see pickup at checkout when enabled.</p>
+      </details>
+    </section>
+
+    <section id="contact" class="contact">
+      <header class="section-head">
+        <h2>Contact</h2>
+        <p>Questions or a custom request? Reach out below.</p>
+      </header>
+      <form class="contact-form" name="contact" method="post" data-netlify="true" autocomplete="on">
+        <input type="hidden" name="form-name" value="contact">
+        <label>Full name
+          <input type="text" name="name" required autocomplete="name" inputmode="text">
+        </label>
+        <label>Email
+          <input type="email" name="email" required autocomplete="email" inputmode="email">
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <p class="notes">Prefer email? <a href="mailto:hello@grandcustoms.example">hello@grandcustoms.example</a></p>
+    </section>
+
+    <section class="newsletter">
+      <h2>Join our list</h2>
+      <p>Be first to know about drops and restocks.</p>
+      <form class="newsletter-form" name="newsletter" method="post" data-netlify="true" autocomplete="on">
+        <input type="hidden" name="form-name" value="newsletter">
+        <label class="visually-hidden" for="email">Email</label>
+        <input id="newsletter-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email" inputmode="email">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Grand Customs LLC • Custom clothing & embroidered patches • Buffalo, NY</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
